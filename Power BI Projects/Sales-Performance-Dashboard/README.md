@@ -1,7 +1,7 @@
 # Sales Performance Dashboard
 ## Dashboard Preview
 
-![Sales Performance Dashboard](dashboard_preview.png)
+![Sales Performance Dashboard](Screenshots/dashboard_preview.png)
 ## Project Overview
 An interactive Power BI dashboard built to analyze sales performance, profitability, product trends, and regional business performance.
 
